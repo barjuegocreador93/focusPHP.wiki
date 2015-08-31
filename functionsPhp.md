@@ -65,6 +65,22 @@ El resultado es:
 
 > _Crea forms rápidamente y de esta forma: **$url** es la direcion destino del form, **$html_putfrom** es elemento html donde estara ubicado el form,**$html_inputs** es un array pero cada posicion de él será un elemento html de esta forma: (**["html"="input","attr"=["type"=>"text","name"=>"name","value"=>"Nombre"]],["html"=>"a","text"=>"click aquí","href"=>"pagina3.html"]**) y por ultimo el **$method** que permite enviar el form como **post** o **get**._
 
+### Ejemplo
 
+`$a= new functionsPhp();`
 
+`$a->createForm("mipagina.php","body",[["html"=>"h1", "text"=>"Hola Mundo"],["html"=>"input","attr"=>["type"=>"text","name"=>"Nombre", "placeholder"=>"Nombre"]]],"get");`
+
+El resultado es:
+`    <body>
+
+      <form action="mipagina.php" method="post">
+
+         <h1>Hola Mundo</h1>
+
+         <input type="text" name="nombre" placeholder="Nombre">  
+
+      </form>
+
+    </body>
 
