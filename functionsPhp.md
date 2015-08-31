@@ -29,5 +29,34 @@ si $etiquets == 2 entonces
 si $etiquets == 1 entonces
 `<$html $attr >`
 
+### Ejemplo
+
+`$a= new functionsPhp();`
+
+`$i=$a->mkjhtmlPHP("h1", array("class"=>"miClase"), "Hola Mundo","frist",2);`
+
+`$i.=$a->mkjhtmlPHP("input", array("type"=>"text", "name"=>"Nombre", "placeholder"=>"Nombre"),"final");`
+
+`$i.=$a->mkjhtmlPHP("form", array("action"=>"mipagina.php","method"=>"post"),**$i**,"frist",2);`
+
+`$i.=$a->mkjqueryPHP("body","append",$i);`
+
+`$a->mkjsPHP(";",$i);`
+
+
+El resultado es:
+
+`    <body>
+
+      <form action="mipagina.php" method="post">
+
+         <h1>Hola Mundo</h1>
+
+         <input type="text" name="nombre" placeholder="Nombre">  
+
+      </form>
+
+    </body>
+`
 
 
