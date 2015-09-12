@@ -24,3 +24,4 @@
 
 1. Php interprete >= 5.6
 2. MySql
+3. JQuery
