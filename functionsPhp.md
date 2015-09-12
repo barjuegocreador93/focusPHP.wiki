@@ -1,13 +1,5 @@
 >_functionsPhp es una clase de PHP que te permite crear codigo HTML o JS con tus variables de PHP si tener que usar los tres lenguajes al tiempo!_
 
-# 1. functionsPhp
-  1. Constructor
-  2. **mkjsPHP**
-  2. **mkjqueryPHP**
-  2. **mkjhtmlPHP**
-  2. **createForm**
-  2. **custom_form_login**
-  2. **custom_form_login**
 
 ### mkjsPHP(#1,#2,#3) void
 
