@@ -66,7 +66,7 @@ El resultado es:
 El resultado es:
 `    <body>
 
-      <form action="mipagina.php" method="post">
+      <form action="mipagina.php" method="get">
 
          <h1>Hola Mundo</h1>
 
