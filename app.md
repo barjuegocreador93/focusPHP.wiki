@@ -30,5 +30,5 @@
 `
 > App toma los datos de la base de datos [App-User del codigo sql](https://github.com/barjuegocreador93/focusPHP/blob/master/data_base/Apps-User_User.sql) Usando mysql con php en [db_user.php](https://github.com/barjuegocreador93/focusPHP/blob/master/APP/db_user.php)
 
-> la class app hereda los metodos de functionPhp, lo cual facilita crear elementos de html o js con las variables de php y hablar un solo lenguaje.
+> La class app hereda los metodos de functionPhp, lo cual facilita crear elementos de html o js con las variables de php y hablar un solo lenguaje.
 
