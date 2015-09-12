@@ -1,6 +1,6 @@
 # focusPhp
 
->Haz una app, crea elementos de html o js con las variables de php y hablar un solo lenguaje.
+>Haz una app, crea elementos de html o js con las variables de php y habla un solo lenguaje!.
 
 ***
 [Codigo fuente](https://github.com/barjuegocreador93/focusPHP)
