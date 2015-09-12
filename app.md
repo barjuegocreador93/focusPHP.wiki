@@ -3,7 +3,7 @@
 > App es el objeto de php que facilita el ingreso y registro del usuario a el sitio web, dividiendo nuestro sitio en dos secciones:
 
 1. Proceso de admición
-2. Logueado 
+2. [Seccion inciada]()
 
 ` <div id="registrar"></div>`
 
