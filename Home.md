@@ -1,5 +1,6 @@
 # focusPhp
 ***
+[codigo fuente](https://github.com/barjuegocreador93/focusPHP)
 ## Estado:
 
 > Actualmente focusPhp cuenta con material para agregar usuarios pero no autentica sus correos hasta el moemento, pero cuneta con herraminetas seguras, como, solo redireciona a una web de la app si a pasado por proceso de login aceptado por la base de datos.  
