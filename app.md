@@ -13,6 +13,7 @@
 
      //name file: index.php 
      include('db_user.php');
+     include('funcionPhp');
      include('app.php');
 
      $a = new app();//Proceso de admición
