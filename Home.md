@@ -12,7 +12,7 @@
 
 > El topico actual es mirar como php puede crear tablas dentro de una base de datos. 
 
-![Modelo de registro de usuario](https://lh4.googleusercontent.com/g0DtGqc4AbVRugC7t0CHBvdwo3odZ41w9T67LN1t4Ta_wbbsTIMuqJ8M08hBuJsED6Q6kyslzptt6hc=w1349-h685)
+![Modelo de registro de usuario](https://www.draw.io/gadget.xml?embed=0&diagram=0BwNt4HejIxvyN19Kc1ItaW44MUE&type=1&title=db_user_main.png&height=395)
 
 ## Visión 
 
