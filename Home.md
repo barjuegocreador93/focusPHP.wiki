@@ -12,7 +12,7 @@
 
 > El topico actual es mirar como php puede crear tablas dentro de una base de datos. 
 
-![](https://lh6.googleusercontent.com/rRedkd3Co6l2D0XA_GtYlPVkFY4XtpH8xY6OSZKdEagY0OMzyzNvthAcAx0T47mmQXe3QzAh0pfsrRQ=w1349-h685)
+![](https://goo.gl/TsMVEc)
 
 ## Visión 
 
